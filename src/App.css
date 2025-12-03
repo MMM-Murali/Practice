@@ -1,0 +1,89 @@
+h3{
+  display: inline;
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 2%;
+}
+
+.Navbar {
+  background-color: #f8f9fa; 
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+
+.li a {
+  text-decoration: none;
+  color: #333; 
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s ease;
+  
+}
+
+
+.li a:hover {
+  color: #007bff;
+}
+
+h1{
+  color: rgb(59, 59, 59);
+  text-align: center;
+  padding: 5rem;
+}
+
+/* Counter  */
+
+.counter-container {
+  text-align: center;
+  background-color: #f2f2f2; /* light gray background */
+  width: 90%;              /* Take up most of the horizontal space */
+  max-width: 650px;        /* But no wider than 350px */
+  margin: 50px auto;       /* Center horizontally, with vertical margin */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;  /* Include padding in width calculations */
+}
+
+.count-display {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333; 
+  margin-bottom: 20px;
+}
+
+.counter-button {
+  background-color: #4CAF50; 
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.counter-button:hover {
+  background-color: #45a049; 
+}
+
+.counter-button:nth-child(2) {
+  background-color: #f44336; 
+}
+
+.counter-button:nth-child(2):hover {
+  background-color: #d32f2f;
+}
+
+
